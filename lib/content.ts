@@ -244,6 +244,11 @@ export const playCategories: PlayCategory[] = [
     more: "另有《部落冲突》（18 本）《皇室战争》《星际争霸 2》。",
   },
   {
+    title: "竞速",
+    entries: [{ name: "《狂野飙车 8》", hours: 300, label: "300h+" }],
+    more: "另有《地平线 5》《QQ 飞车》《马里奥赛车 8》等。",
+  },
+  {
     title: "其他",
     entries: [
       { name: "《深海迷航》系列", label: "已有内容通关" },
